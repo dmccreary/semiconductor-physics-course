@@ -4,7 +4,7 @@ site_author: 'Dan McCreary'
 repo_name: 'GitHub Repo'
 site_url: 'https://dmccreary.github.io/semiconductor-physics-course/'
 repo_url: 'https://github.com/dmccreary/semiconductor-physics-course'
-edit_uri: 'blob/master/docs'
+edit_uri: 'blob/main/docs'
 
 exclude_docs: |
   img/cover-image-prompt.md
