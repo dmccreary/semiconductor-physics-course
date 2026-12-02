@@ -3,6 +3,7 @@
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 [![Website](https://img.shields.io/badge/Website-Live-brightgreen)](https://dmccreary.github.io/semiconductor-physics-course/)
 [![Built with MkDocs](https://img.shields.io/badge/Built%20with-MkDocs-blue)](https://www.mkdocs.org/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 
 > **An interactive educational resource for teaching semiconductor physics with AI-generated simulations and comprehensive course materials.**
 
@@ -75,6 +76,7 @@ By the end of this course, students will be able to:
 
 - **[MkDocs](https://www.mkdocs.org/)** - Static site generator
 - **[Material Theme](https://squidfunk.github.io/mkdocs-material/)** - Modern documentation theme
+- **[Zensical](https://zensical.org)** - Rust-based successor to MkDocs, built by the same Material for MkDocs team, which this project also builds with
 - **Interactive Simulations** - AI-generated web-based MicroSims
 - **Markdown** - Content authoring
 
@@ -99,12 +101,14 @@ To fully benefit from this course, students should have:
 
 2. **Install MkDocs and dependencies**
    ```bash
-   pip install mkdocs mkdocs-material
+   pip install mkdocs mkdocs-material   # the established builder
+   pip install zensical                 # the new one
    ```
 
 3. **Serve the site locally**
    ```bash
    mkdocs serve
+   # or: zensical serve
    ```
 
 4. **Open in browser**
@@ -114,6 +118,7 @@ To fully benefit from this course, students should have:
 
 ```bash
 mkdocs build
+# or: zensical build -s
 ```
 
 The static site will be generated in the `site/` directory.
