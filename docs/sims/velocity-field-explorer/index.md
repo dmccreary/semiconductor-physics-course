@@ -1,9 +1,9 @@
 ---
 title: Velocity-Field Relationship Explorer
 description: Log-log plot of drift velocity against electric field for electrons and holes in silicon, GaAs, and germanium. See the linear regime, the transition, and velocity saturation, with the low-field tangent, the critical field, and a sketch of how the carrier energy distribution heats up.
-image: /sims/velocity-field-explorer/velocity-field-explorer.png
-og:image: /sims/velocity-field-explorer/velocity-field-explorer.png
-twitter:image: /sims/velocity-field-explorer/velocity-field-explorer.png
+image: sims/velocity-field-explorer/velocity-field-explorer.png
+og:image: sims/velocity-field-explorer/velocity-field-explorer.png
+twitter:image: sims/velocity-field-explorer/velocity-field-explorer.png
 social:
    cards: false
 ---

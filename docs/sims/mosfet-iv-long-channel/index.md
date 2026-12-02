@@ -1,9 +1,9 @@
 ---
 title: Long-Channel MOSFET I-V Explorer
 description: Output and transfer characteristics of a long-channel MOSFET from the square-law model. See the triode, saturation, and subthreshold regions, read the transconductance and output conductance at any operating point, and watch the channel pinch off.
-image: /sims/mosfet-iv-long-channel/mosfet-iv-long-channel.png
-og:image: /sims/mosfet-iv-long-channel/mosfet-iv-long-channel.png
-twitter:image: /sims/mosfet-iv-long-channel/mosfet-iv-long-channel.png
+image: sims/mosfet-iv-long-channel/mosfet-iv-long-channel.png
+og:image: sims/mosfet-iv-long-channel/mosfet-iv-long-channel.png
+twitter:image: sims/mosfet-iv-long-channel/mosfet-iv-long-channel.png
 social:
    cards: false
 ---

@@ -1,9 +1,9 @@
 ---
 title: Quantum Well Energy Level Explorer
 description: Bound states of a finite square quantum well. The MicroSim solves for the energy levels and wavefunctions, compares them with the infinite-well formula, and shows the staircase density of states of the well beside the square-root density of states of the bulk material.
-image: /sims/quantum-well-explorer/quantum-well-explorer.png
-og:image: /sims/quantum-well-explorer/quantum-well-explorer.png
-twitter:image: /sims/quantum-well-explorer/quantum-well-explorer.png
+image: sims/quantum-well-explorer/quantum-well-explorer.png
+og:image: sims/quantum-well-explorer/quantum-well-explorer.png
+twitter:image: sims/quantum-well-explorer/quantum-well-explorer.png
 social:
    cards: false
 ---

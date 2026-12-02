@@ -4,6 +4,11 @@ description: Students will calculate the tunnel probability through a rectangula
 status: implemented
 library: p5.js
 bloom_level: L5 (Evaluate)
+image: sims/quantum-tunneling-explorer/quantum-tunneling-explorer.png
+og:image: sims/quantum-tunneling-explorer/quantum-tunneling-explorer.png
+twitter:image: sims/quantum-tunneling-explorer/quantum-tunneling-explorer.png
+social:
+   cards: false
 ---
 
 # Quantum Tunneling Probability Explorer

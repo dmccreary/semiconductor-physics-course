@@ -1,9 +1,9 @@
 ---
 title: Solar Cell I-V Curve Explorer
 description: A single-diode model of an illuminated solar cell. The MicroSim plots current density and power density against voltage, marks the short-circuit current, the open-circuit voltage, and the maximum power point, and reports the fill factor and efficiency for a silicon cell, a GaAs cell, and a perovskite-silicon tandem cell.
-image: /sims/solar-cell-iv-explorer/solar-cell-iv-explorer.png
-og:image: /sims/solar-cell-iv-explorer/solar-cell-iv-explorer.png
-twitter:image: /sims/solar-cell-iv-explorer/solar-cell-iv-explorer.png
+image: sims/solar-cell-iv-explorer/solar-cell-iv-explorer.png
+og:image: sims/solar-cell-iv-explorer/solar-cell-iv-explorer.png
+twitter:image: sims/solar-cell-iv-explorer/solar-cell-iv-explorer.png
 social:
    cards: false
 ---

@@ -4,6 +4,11 @@ description: Students will calculate intrinsic carrier concentration as a functi
 status: implemented
 library: Chart.js
 bloom_level: L5 (Evaluate)
+image: sims/intrinsic-concentration-temperature/intrinsic-concentration-temperature.png
+og:image: sims/intrinsic-concentration-temperature/intrinsic-concentration-temperature.png
+twitter:image: sims/intrinsic-concentration-temperature/intrinsic-concentration-temperature.png
+social:
+   cards: false
 ---
 
 # Temperature Dependence of ni Explorer

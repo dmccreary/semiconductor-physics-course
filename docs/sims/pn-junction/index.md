@@ -1,9 +1,9 @@
 ---
 title: P-N Junction Voltage Explorer
 description: Interactive simulation of a silicon p-n junction under bias. Drag a voltage slider from deep reverse bias to strong forward bias and watch the depletion region, space charge, electric field, and mobile carriers respond in real time.
-image: /sims/pn-junction/pn-junction.png
-og:image: /sims/pn-junction/pn-junction.png
-twitter:image: /sims/pn-junction/pn-junction.png
+image: sims/pn-junction/pn-junction.png
+og:image: sims/pn-junction/pn-junction.png
+twitter:image: sims/pn-junction/pn-junction.png
 social:
    cards: false
 ---

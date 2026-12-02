@@ -1,9 +1,9 @@
 ---
 title: Hall Effect Measurement Simulator
 description: Top view of a silicon Hall bar carrying a current in a perpendicular magnetic field. Watch the carriers pushed toward one face, read the Hall voltage, and extract the carrier type, carrier concentration, and Hall mobility. Switch between n-type and p-type or flip the field to see the sign change.
-image: /sims/hall-effect-simulator/hall-effect-simulator.png
-og:image: /sims/hall-effect-simulator/hall-effect-simulator.png
-twitter:image: /sims/hall-effect-simulator/hall-effect-simulator.png
+image: sims/hall-effect-simulator/hall-effect-simulator.png
+og:image: sims/hall-effect-simulator/hall-effect-simulator.png
+twitter:image: sims/hall-effect-simulator/hall-effect-simulator.png
 social:
    cards: false
 ---

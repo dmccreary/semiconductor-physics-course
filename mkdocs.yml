@@ -7,9 +7,9 @@ repo_url: 'https://github.com/dmccreary/semiconductor-physics-course'
 edit_uri: 'blob/main/docs'
 
 exclude_docs: |
-  img/cover-image-prompt.md
-  img/mascot/character-sheet.md
-  img/mascot/image-prompts.md
+  **/*image-prompt*.md
+  **/*cover-prompt*.md
+  **/character-sheet.md
 
 nav:
   - Home: index.md
@@ -53,6 +53,7 @@ nav:
     - learning-graph/chapter-metrics.md
     - learning-graph/index-template.md
     - learning-graph/logs/learning-graph-generator-0.05-2026-06-02.md
+    - learning-graph/logs/faq.md
   
   - MicroSims:
     - List of MicroSims: sims/index.md
@@ -101,11 +102,14 @@ nav:
   - References: references.md
   - License: license.md
   - Contact: contact.md
+  - How We Built This Site: how-we-built-this-site.md
  
 # Dan's Microsite Standards from here down
 
 theme:
   name: material
+  variant: classic
+  custom_dir: overrides
   extra_css:
     - styles/custom.css
   logo: img/mascot/welcome.png
@@ -125,6 +129,8 @@ theme:
     # this adds the prev and next icons in the footer
     - navigation.footer
     - content.action.edit
+hooks:
+  - hooks/mkdocs_serve_warning.py
 plugins:
   - search
 #  - social

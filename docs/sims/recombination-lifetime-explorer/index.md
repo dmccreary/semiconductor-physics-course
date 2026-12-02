@@ -1,9 +1,9 @@
 ---
 title: Recombination Lifetime Explorer
 description: Three linked panels for radiative, Shockley-Read-Hall, and Auger recombination in an n-type semiconductor. A band diagram shows each path's share of the recombination rate, a decay plot shows how the excess carriers disappear, and a lifetime-versus-doping plot shows where each mechanism dominates.
-image: /sims/recombination-lifetime-explorer/recombination-lifetime-explorer.png
-og:image: /sims/recombination-lifetime-explorer/recombination-lifetime-explorer.png
-twitter:image: /sims/recombination-lifetime-explorer/recombination-lifetime-explorer.png
+image: sims/recombination-lifetime-explorer/recombination-lifetime-explorer.png
+og:image: sims/recombination-lifetime-explorer/recombination-lifetime-explorer.png
+twitter:image: sims/recombination-lifetime-explorer/recombination-lifetime-explorer.png
 social:
    cards: false
 ---

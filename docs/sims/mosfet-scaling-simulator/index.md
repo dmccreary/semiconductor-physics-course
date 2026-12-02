@@ -1,9 +1,9 @@
 ---
 title: MOSFET Scaling Simulator
 description: Shrink a transistor from 1 micrometer to 5 nm and watch the short-channel effects, speed, and power density change. Compare planar, FDSOI, FinFET, and gate-all-around architectures, and see where constant-field (Dennard) scaling stops.
-image: /sims/mosfet-scaling-simulator/mosfet-scaling-simulator.png
-og:image: /sims/mosfet-scaling-simulator/mosfet-scaling-simulator.png
-twitter:image: /sims/mosfet-scaling-simulator/mosfet-scaling-simulator.png
+image: sims/mosfet-scaling-simulator/mosfet-scaling-simulator.png
+og:image: sims/mosfet-scaling-simulator/mosfet-scaling-simulator.png
+twitter:image: sims/mosfet-scaling-simulator/mosfet-scaling-simulator.png
 social:
    cards: false
 ---

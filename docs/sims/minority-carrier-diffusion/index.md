@@ -1,9 +1,9 @@
 ---
 title: Minority Carrier Diffusion Length Visualizer
 description: Watch minority holes random-walk into an n-type semiconductor and recombine. A histogram of the walkers is compared with the analytical exponential profile, and sliders for lifetime and diffusion coefficient show how the diffusion length changes. Includes a pulse-injection mode and uniform illumination with a recombining surface.
-image: /sims/minority-carrier-diffusion/minority-carrier-diffusion.png
-og:image: /sims/minority-carrier-diffusion/minority-carrier-diffusion.png
-twitter:image: /sims/minority-carrier-diffusion/minority-carrier-diffusion.png
+image: sims/minority-carrier-diffusion/minority-carrier-diffusion.png
+og:image: sims/minority-carrier-diffusion/minority-carrier-diffusion.png
+twitter:image: sims/minority-carrier-diffusion/minority-carrier-diffusion.png
 social:
    cards: false
 ---

@@ -4,6 +4,11 @@ description: Students will calculate Miller indices from axis intercepts and ide
 status: implemented
 library: p5.js
 bloom_level: L3 (Apply)
+image: sims/miller-indices-explorer/miller-indices-explorer.png
+og:image: sims/miller-indices-explorer/miller-indices-explorer.png
+twitter:image: sims/miller-indices-explorer/miller-indices-explorer.png
+social:
+   cards: false
 ---
 
 # Miller Indices Crystal Plane Explorer

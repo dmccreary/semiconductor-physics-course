@@ -4,6 +4,11 @@ description: Students will calculate the quantized energy levels of a particle c
 status: implemented
 library: p5.js
 bloom_level: L3 (Apply)
+image: sims/particle-in-a-box-explorer/particle-in-a-box-explorer.png
+og:image: sims/particle-in-a-box-explorer/particle-in-a-box-explorer.png
+twitter:image: sims/particle-in-a-box-explorer/particle-in-a-box-explorer.png
+social:
+   cards: false
 ---
 
 # Particle in a Box — Energy Level Explorer

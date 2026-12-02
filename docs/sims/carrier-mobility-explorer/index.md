@@ -1,9 +1,9 @@
 ---
 title: Carrier Mobility Explorer
 description: Two log-log plots of electron or hole mobility in silicon, against temperature and against doping, with a separate curve for each scattering mechanism. Switch mechanisms on and off to see Matthiessen's rule decide the total.
-image: /sims/carrier-mobility-explorer/carrier-mobility-explorer.png
-og:image: /sims/carrier-mobility-explorer/carrier-mobility-explorer.png
-twitter:image: /sims/carrier-mobility-explorer/carrier-mobility-explorer.png
+image: sims/carrier-mobility-explorer/carrier-mobility-explorer.png
+og:image: sims/carrier-mobility-explorer/carrier-mobility-explorer.png
+twitter:image: sims/carrier-mobility-explorer/carrier-mobility-explorer.png
 social:
    cards: false
 ---

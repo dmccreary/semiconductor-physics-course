@@ -4,6 +4,11 @@ description: Students will identify the five point defect types in a crystal lat
 status: implemented
 library: p5.js
 bloom_level: L2 (Understand)
+image: sims/point-defect-visualizer/point-defect-visualizer.png
+og:image: sims/point-defect-visualizer/point-defect-visualizer.png
+twitter:image: sims/point-defect-visualizer/point-defect-visualizer.png
+social:
+   cards: false
 ---
 
 # Point Defect Visualizer

@@ -1,9 +1,9 @@
 ---
 title: P-N Junction Explorer
 description: Four linked plots for a silicon p-n junction. Set the bias, the doping on each side, and the temperature, and watch the band diagram, the charge and field, the current-voltage curve, and the carrier profiles change together.
-image: /sims/pn-junction-explorer/pn-junction-explorer.png
-og:image: /sims/pn-junction-explorer/pn-junction-explorer.png
-twitter:image: /sims/pn-junction-explorer/pn-junction-explorer.png
+image: sims/pn-junction-explorer/pn-junction-explorer.png
+og:image: sims/pn-junction-explorer/pn-junction-explorer.png
+twitter:image: sims/pn-junction-explorer/pn-junction-explorer.png
 social:
    cards: false
 ---

@@ -1,9 +1,9 @@
 ---
 title: MOS Capacitor C-V Explorer
 description: High-frequency and low-frequency capacitance-voltage curves of a MOS capacitor on p-type silicon, with the band diagram at a chosen gate voltage. Change the oxide thickness, doping, oxide charge, interface traps, and gate work function to see the curve shift, stretch, and change shape.
-image: /sims/mos-cv-explorer/mos-cv-explorer.png
-og:image: /sims/mos-cv-explorer/mos-cv-explorer.png
-twitter:image: /sims/mos-cv-explorer/mos-cv-explorer.png
+image: sims/mos-cv-explorer/mos-cv-explorer.png
+og:image: sims/mos-cv-explorer/mos-cv-explorer.png
+twitter:image: sims/mos-cv-explorer/mos-cv-explorer.png
 social:
    cards: false
 ---

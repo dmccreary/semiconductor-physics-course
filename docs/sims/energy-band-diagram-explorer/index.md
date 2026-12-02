@@ -4,6 +4,11 @@ description: Students will identify E_C, E_V, and E_g on an energy band diagram 
 status: implemented
 library: p5.js
 bloom_level: L2 (Understand)
+image: sims/energy-band-diagram-explorer/energy-band-diagram-explorer.png
+og:image: sims/energy-band-diagram-explorer/energy-band-diagram-explorer.png
+twitter:image: sims/energy-band-diagram-explorer/energy-band-diagram-explorer.png
+social:
+   cards: false
 ---
 
 # Interactive Energy Band Diagram Explorer

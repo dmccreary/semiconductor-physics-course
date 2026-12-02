@@ -1,9 +1,9 @@
 ---
 title: LED Efficiency and Laser Threshold Explorer
 description: A two-mode MicroSim for semiconductor light sources. LED mode shows the efficiency droop of the ABC recombination model. Laser mode finds the threshold where modal gain equals cavity loss and draws the light-current curve with its threshold kink.
-image: /sims/led-laser-efficiency-explorer/led-laser-efficiency-explorer.png
-og:image: /sims/led-laser-efficiency-explorer/led-laser-efficiency-explorer.png
-twitter:image: /sims/led-laser-efficiency-explorer/led-laser-efficiency-explorer.png
+image: sims/led-laser-efficiency-explorer/led-laser-efficiency-explorer.png
+og:image: sims/led-laser-efficiency-explorer/led-laser-efficiency-explorer.png
+twitter:image: sims/led-laser-efficiency-explorer/led-laser-efficiency-explorer.png
 social:
    cards: false
 ---

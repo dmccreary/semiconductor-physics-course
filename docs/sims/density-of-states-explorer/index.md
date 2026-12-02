@@ -4,6 +4,11 @@ description: Students will predict and compare g(E) in 3D, 2D, 1D, and 0D and ex
 status: implemented
 library: p5.js
 bloom_level: L2 (Understand)
+image: sims/density-of-states-explorer/density-of-states-explorer.png
+og:image: sims/density-of-states-explorer/density-of-states-explorer.png
+twitter:image: sims/density-of-states-explorer/density-of-states-explorer.png
+social:
+   cards: false
 ---
 
 # Dimensionality and Density of States Explorer

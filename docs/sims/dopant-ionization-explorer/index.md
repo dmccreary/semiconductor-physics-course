@@ -1,9 +1,9 @@
 ---
 title: Dopant Ionization Fraction vs. Temperature
 description: Interactive plot of the fraction of ionized donors or acceptors in silicon from 50 K to 600 K, with a band diagram showing how the Fermi level moves relative to the dopant level. Choose the dopant, the doping concentration, and a probe temperature.
-image: /sims/dopant-ionization-explorer/dopant-ionization-explorer.png
-og:image: /sims/dopant-ionization-explorer/dopant-ionization-explorer.png
-twitter:image: /sims/dopant-ionization-explorer/dopant-ionization-explorer.png
+image: sims/dopant-ionization-explorer/dopant-ionization-explorer.png
+og:image: sims/dopant-ionization-explorer/dopant-ionization-explorer.png
+twitter:image: sims/dopant-ionization-explorer/dopant-ionization-explorer.png
 social:
    cards: false
 ---

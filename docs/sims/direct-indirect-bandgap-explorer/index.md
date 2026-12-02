@@ -4,6 +4,11 @@ description: Students will distinguish (Analyze, L4) direct and indirect bandgap
 status: implemented
 library: p5.js
 bloom_level: L4 (Analyze)
+image: sims/direct-indirect-bandgap-explorer/direct-indirect-bandgap-explorer.png
+og:image: sims/direct-indirect-bandgap-explorer/direct-indirect-bandgap-explorer.png
+twitter:image: sims/direct-indirect-bandgap-explorer/direct-indirect-bandgap-explorer.png
+social:
+   cards: false
 ---
 
 # Direct vs. Indirect Bandgap — E-k Diagram Explorer

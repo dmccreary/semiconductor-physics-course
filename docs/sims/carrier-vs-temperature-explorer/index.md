@@ -1,9 +1,9 @@
 ---
 title: Carrier Concentration vs. Temperature
 description: Log-scale plot of the electron and hole concentrations in doped silicon from 50 K to 1000 K, with the freeze-out, extrinsic, and intrinsic regimes shaded. Change the doping type and concentration to see the regime boundaries move.
-image: /sims/carrier-vs-temperature-explorer/carrier-vs-temperature-explorer.png
-og:image: /sims/carrier-vs-temperature-explorer/carrier-vs-temperature-explorer.png
-twitter:image: /sims/carrier-vs-temperature-explorer/carrier-vs-temperature-explorer.png
+image: sims/carrier-vs-temperature-explorer/carrier-vs-temperature-explorer.png
+og:image: sims/carrier-vs-temperature-explorer/carrier-vs-temperature-explorer.png
+twitter:image: sims/carrier-vs-temperature-explorer/carrier-vs-temperature-explorer.png
 social:
    cards: false
 ---

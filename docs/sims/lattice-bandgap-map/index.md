@@ -4,6 +4,11 @@ description: Students will compare lattice constants and bandgaps of common semi
 status: implemented
 library: Chart.js
 bloom_level: L5 (Evaluate)
+image: sims/lattice-bandgap-map/lattice-bandgap-map.png
+og:image: sims/lattice-bandgap-map/lattice-bandgap-map.png
+twitter:image: sims/lattice-bandgap-map/lattice-bandgap-map.png
+social:
+   cards: false
 ---
 
 # Semiconductor Lattice Constant and Bandgap Map

@@ -1,3 +1,11 @@
+---
+image: sims/graph-viewer/graph-viewer.png
+og:image: sims/graph-viewer/graph-viewer.png
+twitter:image: sims/graph-viewer/graph-viewer.png
+social:
+   cards: false
+---
+
 # Learning Graph Viewer
 
 This interactive viewer allows you to explore the learning graph for this course.

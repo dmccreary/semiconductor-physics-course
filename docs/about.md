@@ -8,7 +8,7 @@ description: "About Semiconductor Physics Course — its purpose, audience, desi
 ## Welcome from Nova
 
 !!! mascot-welcome "Welcome, Fellow Particles!"
-    ![Nova waving welcome](../img/mascot/welcome.png){ class="mascot-admonition-img" }
+    ![Nova waving welcome](img/mascot/welcome.png){ class="mascot-admonition-img" }
     Hey there, fellow particles! I'm Nova, your electron sprite guide through the quantum world of semiconductors. This book takes you from the very foundations — why silicon conducts at all — all the way to FinFETs, quantum wells, and laser diodes. Whether you're a junior-year EE student or a practicing engineer brushing up on the physics inside your devices, you're in exactly the right place. Let's get excited!
 
 ## Why This Intelligent Textbook

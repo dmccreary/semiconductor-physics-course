@@ -4,6 +4,11 @@ description: Students will read and interpret E-k diagrams for real semiconducto
 status: implemented
 library: p5.js
 bloom_level: L4 (Analyze)
+image: sims/ek-band-structure-explorer/ek-band-structure-explorer.png
+og:image: sims/ek-band-structure-explorer/ek-band-structure-explorer.png
+twitter:image: sims/ek-band-structure-explorer/ek-band-structure-explorer.png
+social:
+   cards: false
 ---
 
 # Interactive E-k Band Structure Explorer

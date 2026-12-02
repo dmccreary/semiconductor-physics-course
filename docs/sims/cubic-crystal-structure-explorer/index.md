@@ -4,6 +4,11 @@ description: Students will identify atomic positions in SC, BCC, FCC, and diamon
 status: implemented
 library: p5.js
 bloom_level: L1/L3 (Remember/Apply)
+image: sims/cubic-crystal-structure-explorer/cubic-crystal-structure-explorer.png
+og:image: sims/cubic-crystal-structure-explorer/cubic-crystal-structure-explorer.png
+twitter:image: sims/cubic-crystal-structure-explorer/cubic-crystal-structure-explorer.png
+social:
+   cards: false
 ---
 
 # Cubic Crystal Structure Explorer

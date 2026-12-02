@@ -1,9 +1,9 @@
 ---
 title: BJT Operating Regions Explorer
 description: Output characteristics of a bipolar transistor with a load line and the DC operating point. See the saturation, forward active, and cutoff regions, how they follow from the bias of the two junctions, and how the Early voltage tilts the curves.
-image: /sims/bjt-operating-regions/bjt-operating-regions.png
-og:image: /sims/bjt-operating-regions/bjt-operating-regions.png
-twitter:image: /sims/bjt-operating-regions/bjt-operating-regions.png
+image: sims/bjt-operating-regions/bjt-operating-regions.png
+og:image: sims/bjt-operating-regions/bjt-operating-regions.png
+twitter:image: sims/bjt-operating-regions/bjt-operating-regions.png
 social:
    cards: false
 ---

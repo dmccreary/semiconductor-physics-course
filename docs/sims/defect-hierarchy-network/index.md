@@ -4,6 +4,11 @@ description: Students will classify crystal defects by dimensionality and identi
 status: implemented
 library: vis-network
 bloom_level: L4 (Analyze)
+image: sims/defect-hierarchy-network/defect-hierarchy-network.png
+og:image: sims/defect-hierarchy-network/defect-hierarchy-network.png
+twitter:image: sims/defect-hierarchy-network/defect-hierarchy-network.png
+social:
+   cards: false
 ---
 
 # Crystal Defect Hierarchy Network

@@ -1,9 +1,9 @@
 ---
 title: Heterojunction Band Alignment Visualizer
 description: Choose two semiconductors and see their band edges lined up on a common vacuum level. The sim works out the conduction and valence band offsets with Anderson's rule and tells you whether the junction is Type I, Type II, or Type III.
-image: /sims/heterojunction-band-alignment/heterojunction-band-alignment.png
-og:image: /sims/heterojunction-band-alignment/heterojunction-band-alignment.png
-twitter:image: /sims/heterojunction-band-alignment/heterojunction-band-alignment.png
+image: sims/heterojunction-band-alignment/heterojunction-band-alignment.png
+og:image: sims/heterojunction-band-alignment/heterojunction-band-alignment.png
+twitter:image: sims/heterojunction-band-alignment/heterojunction-band-alignment.png
 social:
    cards: false
 ---

@@ -4,6 +4,11 @@ description: Students will apply the Fermi-Dirac distribution to calculate elect
 status: implemented
 library: p5.js
 bloom_level: L3 (Apply)
+image: sims/fermi-dirac-explorer/fermi-dirac-explorer.png
+og:image: sims/fermi-dirac-explorer/fermi-dirac-explorer.png
+twitter:image: sims/fermi-dirac-explorer/fermi-dirac-explorer.png
+social:
+   cards: false
 ---
 
 # Fermi-Dirac Distribution and Carrier Concentration Explorer
